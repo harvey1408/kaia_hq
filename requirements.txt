@@ -1,0 +1,21 @@
+# Twitter API
+virtuals-tweepy
+
+# OpenAI for text generation
+openai
+
+# Environment & Config
+python-dotenv
+
+# Database (PostgreSQL + pgvector)
+psycopg2-binary
+SQLAlchemy
+pgvector
+
+# Embeddings (Local model)
+sentence-transformers
+torch
+
+# API Server
+flask
+flask-cors
